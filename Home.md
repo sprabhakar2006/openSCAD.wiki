@@ -5,15 +5,21 @@ Welcome to the openSCAD wiki!
 **function prism(sec,path,m_points):**
 
 3 arguments are taken:
+
 sec: section is a 2d section which needs to be extruded
+
 path: path is a 2d path in which shape the above section should be extruded
+
 m_points: multiple points on the section along the path e.g. if the section is a long line and we need a point every 5 mm, m_points can be defined as 5. In case not required, leave this option undefined.
+
 e.g. 
+
 sec can be a circle. command for making a circle with radius 60: 
 
 sec=cir(60);
 
 path can be like the shown below.
+
 command for making this path: 
 
 path= cr(pts1([ [5,0],[-5,0,5],[-3,40,5],[-10,0] ]),10);
