@@ -2,7 +2,7 @@ Welcome to the openSCAD wiki!
 
 **Brief explanation of the functions in dependencies.scad:**
 
-function prism(sec,path):
+**function prism(sec,path):**
 
 2 arguments are taken:
 sec: section is a 2d section which needs to be extruded
@@ -37,7 +37,7 @@ path=cr(pts1([ [5,0],[-5,0,5],[-3,40,5],[-10,0] ]),10);
 swp(prism(sec,path));
 
 
-module surf_extrude(sec,path,t)
+**module surf_extrude(sec,path,t)**
 
 sec: a 2d line in x-y plane
 path: 3d path
