@@ -36,3 +36,43 @@ path=cr(pts1([ [5,0],[-5,0,5],[-3,40,5],[-10,0] ]),10);
 
 swp(prism(sec,path));
 
+
+module surf_extrude(sec,path,t)
+
+sec: a 2d line in x-y plane
+path: 3d path
+t: thickness (- value means thickness towards -z direction)
+
+e.g.
+
+a sine wave can be drawn with following code:
+
+line=[for(i=[-20:20])[i,sin(i*36)] ];
+
+<img width="200" alt="Screenshot 2022-02-21 at 8 53 23 AM" src="https://user-images.githubusercontent.com/55306937/154884012-5e3d0f9b-ec8b-4d6d-baab-fd4df8a53fab.png"> p_lineo(line,.5);
+
+3d path can be drawn with following code:
+
+path=cytz(cr(pts1([ [0,0],[50,10,100],[50,-5] ]),10));
+
+
+<img width="200" alt="Screenshot 2022-02-21 at 8 56 43 AM" src="https://user-images.githubusercontent.com/55306937/154884308-4db5f6c5-7775-4cd8-86fa-e2cd278b9599.png"> p_lineo(path,.5);
+
+following command creates prism like shown below:
+
+surf_extrude(line,path,-1);
+
+<img width="200" alt="Screenshot 2022-02-21 at 9 03 27 AM" src="https://user-images.githubusercontent.com/55306937/154884894-30ab0bc2-6051-4ec8-a814-ab74c42cf365.png">
+
+similarly function surf_extrude(sec,path) has no visualisation and thickness, it is only used for finding the intersection points with the surface produced
+
+complete code:
+
+include<dependencies.scad>
+            
+line=[for(i=[-20:20])[i,sin(i*36)]];
+
+path=cytz(cr(pts1([ [0,0],[50,10,100],[50,-5] ]),10));
+
+surf_extrude(line,path,-1);
+
