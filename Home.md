@@ -24,7 +24,7 @@ command for making this path:
 
 path= cr(pts1([ [5,0],[-5,0,5],[-3,40,5],[-10,0] ]),10);
 
-<img width="200" alt="Screenshot 2022-02-21 at 8 18 05 AM" src="https://user-images.githubusercontent.com/55306937/154881001-95dae76a-fee9-4412-903a-9dbff8d24b93.png">
+<img width="200" alt="Screenshot 2022-02-21 at 8 18 05 AM" src="https://user-images.githubusercontent.com/55306937/154881001-95dae76a-fee9-4412-903a-9dbff8d24b93.png"> p_lineo(path,.5);
 
 with following command the prism like shown below can be created:
 
