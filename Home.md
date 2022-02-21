@@ -6,9 +6,9 @@ Welcome to the openSCAD wiki!
 
 3 arguments are taken:
 
-sec: section is a 2d section which needs to be extruded
+sec: section is a 2d section which needs to be sculpted
 
-path: path is a 2d path in which shape the above section should be extruded
+path: path is a 2d path in which shape the above section should be sculpted
 
 m_points: multiple points on the section along the path e.g. if the section is a long line and we need a point every 5 mm, m_points can be defined as 5. In case not required, leave this option undefined.
 
