@@ -46,7 +46,9 @@ swp(prism(sec,path));
 **module surf_extrude(sec,path,t)**
 
 sec: a 2d line in x-y plane
+
 path: 3d path
+
 t: thickness (- value means thickness towards -z direction)
 
 e.g.
