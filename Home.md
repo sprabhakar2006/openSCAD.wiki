@@ -10,7 +10,7 @@ sec: section is a 2d section which needs to be sculpted
 
 path: path is a 2d path in which shape the above section should be sculpted
 
-m_points: multiple points on the section along the path e.g. if the section is a long line and we need a point every 5 mm, m_points can be defined as 5. In case not required, leave this option undefined.
+m_points: multiple points on the section along the path e.g. if the section is a long line and we need to divide the line in to 5 segments, m_points can be defined as 5. In case not required, leave this option undefined.
 
 e.g. 
 
