@@ -76,6 +76,7 @@
 - [<font size=3><b>example-of-rounding </b></font>:](#example-of-rounding)
 - [<font size=3><b>exclude_points(list1,list_to_exclude) </b></font>: function to remove points from a list](#exclude_points)
 - [<font size=3><b>extrude_sol2path(sec,path1,path2) </b></font>: extrude a solid to a different path, "sec" and "path1" defines the original solid, "path2" defines the path where the shape of the original solid to be extruded](#extrude_sol2path)
+- [<font size=3><b>few rounding strategies </b></font>: ](#few-rounding-strategies)
 - [<font size=3><b>fillet explanation </b></font>:](#fillet-explanation)
 - [<font size=3><b>fillet_2cir(r1,r2,c1,c2,r,s=50) </b></font>: fillet between 2 circles with radius 'r1' and 'r2' and center points 'c1' and 'c2' and 'r' is the radius of the fillet](#fillet_2cir)
 - [<font size=3><b>fillet_3p_3d_cp(p0,p1,p2,r) </b></font>: center point 'cp' of the fillet with 3 known points 'p0,p1,p2' in 3d space. 'r' is the radius of fillet](#fillet_3p_3d_cp)
