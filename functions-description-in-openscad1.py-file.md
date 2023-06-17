@@ -180,6 +180,7 @@
 - [<font size=3><b>sphere(r=0,cp=[0,0,0],s=50) </b></font>: function to draw sphere with radius 'r' , center point 'cp' and number of segments 's'](#sphere)
 - [<font size=3><b>sphere-through-parameteric-equation </b></font>: ](#sphere-through-parameteric-equation)
 - [<font size=3><b>sphere-with-pocket </b></font>: ](#sphere-with-pocket)
+- [<font size=3><b>spline_curve(p0,n=10,f=1) </b></font>: cubic spline curve based on the bezier considering 3 points. p0: control points. n: number of points between each 3 points. f: is a factor which an integer, lower values will make the spline sharp and higher values will be more curvy](#spline-curve)
 - [<font size=3><b>squircle </b></font>: ](#squircle)
 - [<font size=3><b>sunflower </b></font>: ](#sunflower)
 - [<font size=3><b>surf_base(surf,h=0) </b></font>: creates a solid from any surface, 'h' is the height of the base of the surface](#surf_base)
