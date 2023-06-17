@@ -1,6 +1,6 @@
 # Table of Contents (alphabetic ordered) refer file - "examples of various functions.ipynb"
-- [<font size=3><b>2W-wheel </b></font>: 2-wheeler wheel cmpletely designed in openscad]
-- [<font size=3><b>3d-knots </b></font>: various interesting 3d knots]
+- <font size=3><b>2W-wheel </b></font>: 2-wheeler wheel cmpletely designed in openscad
+- <font size=3><b>3d-knots </b></font>: various interesting 3d knots
 - [<font size=3><b>4W-wheel </b></font>: 4-wheeler wheel concept designed in openscad](#4W-wheel)
 - [<font size=3><b>align_sec_1(sec1,sec2)</b></font>: align the 2 sections with same number of points by sequentially changing the start point of a section w.r.t. other section](#align_sec_1)
 - [<font size=3><b>align_sec(sec1,sec2,ang=10) </b></font>: align 2 sections by rotating 1 section w.r.t. other section. 'ang' is the minimum angle of rotation](#align_sec)
