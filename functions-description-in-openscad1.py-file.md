@@ -1,205 +1,213 @@
 # Table of Contents (alphabetic ordered) refer file - "examples of various functions.ipynb"
+
 - <font size=3><b>2W-wheel </b></font>: 2-wheeler wheel cmpletely designed in openscad
 - <font size=3><b>3d-knots </b></font>: various interesting 3d knots
-- [<font size=3><b>4W-wheel </b></font>: 4-wheeler wheel concept designed in openscad](#4W-wheel)
-- [<font size=3><b>align_sec_1(sec1,sec2)</b></font>: align the 2 sections with same number of points by sequentially changing the start point of a section w.r.t. other section](#align_sec_1)
-- [<font size=3><b>align_sec(sec1,sec2,ang=10) </b></font>: align 2 sections by rotating 1 section w.r.t. other section. 'ang' is the minimum angle of rotation](#align_sec)
-- [<font size=3><b>align_sol_1(sol)</b></font>: same a align_sec_1 but for a solid with multiple slices](#align_sol_1)
-- [<font size=3><b>align_sol(sol,ang=10) </b></font>: same as align_sec but for solid with multiple slices](#align_sol)
-- [<font size=3><b>ang_2lineccw(p0,p1,p2) </b></font>: ccw angle of the line p0p2 from base line p0p1](#ang_2lineccw)
-- [<font size=3><b>ang_2linecw(p0,p1,p2) </b></font>: cw angle of the line p0p2 from base line p0p1](#ang_2linecw)
-- [<font size=3><b>ang(x,y)</b></font>: calculates the angle with base(x) and perpendicular(y) distances. if x<0 and y>0 the angle will be 90<x<180](#ang(x,y))
-- [<font size=3><b>another-approach-to-resurface </b></font>: ](#another-approach-to-resurface)
-- [<font size=3><b>arc_2p_3d_cp(n1,p0,p1,r,cw=1) </b></font>: finds center point of the arc with 2 points and a normal](#arc_2p_3d)
-- [<font size=3><b>arc_2p_3d(n1,p0,p1,r,cw=1,s=20) </b></font>: draws an arc with 2 points and normal in 3d space](#arc_2p_3d)
-- [<font size=3><b>arc_2p_cp(p1,p2,r,cw=-1) </b></font>: calculates the center point of an arc based on 2 given points, cw or ccw dirctions are important to calculate the correct center point](#arc_2p_cp)
-- [<font size=3><b>arc_2p(p1,p2,r,cw=1,s=20)</b></font>: calculates arc with 2 given points.cw or ccw will change the arc, also this generates the shortest distance arc](#arc_2p)
-- [<font size=3><b>arc_3d(v=[0,0,1],r=1,theta1=0,theta2=360,cw=-1,s=50) </b></font>: calculates the arc in 3d space w.r.t. plane defined by normal vector 'v1', radius 'r1', start and end angles, cw or ccw and number of segments 's'](#arc_3d)
-- [<font size=3><b>arc_3p_3d(points,s=20) </b></font>: draws an arc through the 3 points list. 's' is the number of segments of the circle](#arc_3p_3d)
-- [<font size=3><b>arc_3p(p1,p2,p3,s=30)</b></font>: function to draw arc with 3 known points 'p1','p2','p3'. 's' is the number of segments of the arc](#arc_3p)
-- [<font size=3><b>arc_long_2p_3d(n1,p0,p1,r,cw=1,s=20) </b></font>: draws a long arc with 2 points and normal](#arc_long_2p_3d)
-- [<font size=3><b>arc_long_2p(p1,p2,r,cw=1,s=20)</b></font>: long arc with 2 points 'p1,p2' with radius 'r' and with orientation clockwise (1) or counterclock wise(-1)](#arc_long_2p)
-- [<font size=3><b>arc(radius=0,start_angle=0,end_angle=0,cp=[0,0],s=20)</b></font>: function for calculating 2d arc. 'cp': center point of the arc. 's': number of segments in the arc](#arc)
-- [<font size=3><b>artifact </b></font>: ](#artifact)
-- [<font size=3><b>axis_rot_1(sol,ax1,loc1,theta)</b></font>: rotate a solid on any pivot point 'loc1' with axis of rotation 'ax1' by an angle 'theta'](#axis_rot_1)
-- [<font size=3><b>axis_rot_o(axis,solid,angle)</b></font>: rotate a solid around an axis considering the solid is centered at origin](#prism1)
-- [<font size=3><b>axis_rot(axis,solid,angle)</b></font>: rotate a solid around an axis](#axis_rot)
-- [<font size=3><b>back-camera-clamp </b></font>: ](#back-camera-clamp)
-- [<font size=3><b>ball-bearing </b></font>:](#ball-bearing)
-- [<font size=3><b>bb(prism)</b></font>: function to find the bounding box dimensions of a prism](#bb)
-- [<font size=3><b>bezier(p,s=10)</b></font>: bezier curve defined by points 'p' and number of segments 's'](#bezier)
-- [<font size=3><b>bottle-with-cut-design </b></font>: ](#bottle-with-cut-design)
-- [<font size=3><b>business-card-holder </b></font>:](#business-card-holder)
-- [<font size=3><b>c_hull(pnt)</b></font>: function to calculate convex hull for a list of points 'pnt'](#c_hull)
-- [<font size=3><b>c2ro_(sol,s)</b></font>: change the orientation of points of a cylinder from circular to rectangular orientation. 'sol': is a cylindrical type 3d shape. 's': number of segments required between each straight line segments](#c2ro_)
-- [<font size=3><b>c2ro(sol,s) </b></font>: change the orientation of points of a cylinder from circular to rectangular orientation. 'sol': is a cylindrical type 3d shape. 's': number of segments required between each straight line segments](#c2ro)
-- [<font size=3><b>c2t3(p) </b></font>: function to convert 2d to 3d, it just adds the z-coordinate to the points list ](#c2t3)
-- [<font size=3><b>c3t2(a)</b></font>: function to convert 3d to 2d, it just removes the z-coordinate from the points list ](#c3t2)
-- [<font size=3><b>cam-profle </b></font>: ](#cam-profile)
-- [<font size=3><b>chimney-panel-support </b></font>:](#chimney-panel-support)
-- [<font size=3><b>cir_2p(p1,p2,r,cw=1,s=20) </b></font>: circle with 2 points 'p1,p2' with radius 'r' and with orientation clockwise (1) or counterclock wise(-1)](#cir_2p)
-- [<font size=3><b>cir_3p_3d(points,s=20)</b></font>: draws a circle through the 3 points list. 's' is the number of segments of the circle](#cir_3p_3d)
-- [<font size=3><b>cir_3p(p1,p2,p3,s=30)</b></font>: function to draw circle with 3 known points 'p1','p2','p3'. 's' is the number of segments of the circle](#cir_3p)
-- [<font size=3><b>cir_p_t(cir,p)</b></font>: circle to point tangent line (point should be outside the circle)](#cir_p_t)
-- [<font size=3><b>circle(r,cp=[0,0],s=50) </b></font>: function for creating points in circle with radius "r", center point "cp" and number of segments "s" ](#circle)
-- [<font size=3><b>coil-example </b></font>:](#coil-example)
-- [<font size=3><b>concave_hull(p_l,k=3)</b></font>:calculate the concave hull of a random list of points. larger number for 'k' will give smoother shape](#concave_hull)
-- [<font size=3><b>cone-through-parameteric-equation </b></font>:](#cone-through-parameteric-equation)
-- [<font size=3><b>convert_3lines2fillet_closed(pnt1,pnt2,pnt3,f=1.9,s=10) </b></font>: Develops a fillet with 3 list of points (pnt1,pnt2,pnt3) in 3d space, f: is a factor which can be reduced to 1.5 in case of self intersection observed, s: number of segments in the fillet, increase the segments in case finer model is required](#convert_3lines2fillet_closed)
-- [<font size=3><b>convert_3lines2fillet(pnt1,pnt2,pnt3,f=1.9,s=10) </b></font>: Develops a fillet with 3 list of points (pnt1,pnt2,pnt3) in 3d space, f: is a factor which can be reduced to 1.5 in case of self intersection observed, s: number of segments in the fillet, increase the segments in case finer model is required](#convert_3lines2fillet)
-- [<font size=3><b>convert_secv(sec) </b></font>: function removes all the radiuses from the section 'sec' where points are ccw](#convert_secv)
-- [<font size=3><b>convert_secv1(sec) </b></font>: function removes all the radiuses from the section 'sec'](#convert_secv1)
-- [<font size=3><b>convert_secv2(sec,d) </b></font>: function removes all the radiuses from the section 'sec' where points are cw. 'd' should be > the maximum radius at cw corner to give the right results](#convert_secv2)
-- [<font size=3><b>convex_hull(pnts)</b></font>: calculates convex hull for a list of points 'pnts'](#convex_hull)
-- [<font size=3><b>convex(sec) </b></font>: function to check whether a section is convex or not](#convex)
-- [<font size=3><b>cp_3p(p1,p2,p3) </b></font>: function to calculate center point of a circle created from 3 known points 'p1','p2','p3'](#cp_3p)
-- [<font size=3><b>cp_arc(arc1) </b></font>: function returns the center point of a given circle or arc](#cp_arc)
-- [<font size=3><b>cp_cir_3d(cir) </b></font>: center point of circle with atleast 3 known list of 'points' in 3d space](#cp_cir_3d)
-- [<font size=3><b>cpo(prism) </b></font>: function to change the orientation of the points of the prism](#cpo)
-- [<font size=3><b>cr_3d(p,s=5) </b></font>: Corner radius 3d where 'p' are the list of points (turtle movement) and 's' is number of segments for each arc](#cr_3d)
-- [<font size=3><b>cr(pl,s=20) </b></font>: function to create section with corner radiuses](#cr(pl,s))
-- [<font size=3><b>cs1(sec,d)</b></font>: creates a cleaning section for removing excess points for offseting a section 'sec' with offset distance 'd'](#cs1)
-- [<font size=3><b>cube(s,center=False) </b></font>: function to draw cube with size 's'](#cube)
-- [<font size=3><b>cut_plane(nv=[0,0,1],size=[5,5],thickness=10,trns1=0,trns2=0,trns3=0) </b></font>: function for defining a solid (cutting plane) oriented as per the defined normal vector, nv: normal vector for defining plane orientation of the section, thickness: thickness or height of the cutting plane, trns1: translate the solid in the direction of normal vector 'nv', trns2: translate the solid in the direction 'right' to the normal vector 'nv', trns3: translate the solid in the direction 'up' to the normal vector 'nv', '-ve' values given to the trns1,trns2,trns3 will translate the solid in the reverse direction ](#cut_plane)
-- [<font size=3><b>cw(sec) </b></font>: function to identify if an enclosed section is clockwise(cw) or counterclockwise(ccw). this returns 1 if section is clockwise and -1 if it is counterclockwise](#cw)
-- [<font size=3><b>cwv(sec) </b></font>: function to identify whether each point in a section is clockwise or counter clockwise.](#cwv)
-- [<font size=3><b>cylinder(r1=1,r2=1,h=1,cp=[0,0],s=50,r=0,d=0,d1=0,d2=0,center=False) </b></font>: function for creating cylinder, cone](#cylinder)
-- [<font size=3><b>cylinder-with-rectangular-pocket </b></font>:](#cylinder-with-rectangular-pocket)
-- [<font size=3><b>cylinder-with-star-pocket </b></font>:](#cylinder-with-star-pocket)
-- [<font size=3><b>cytz(path)</b></font>: converts 'y' points to 'z' points in a 2d list of points](#cytz)
-- [<font size=3><b>drill-bit </b></font>:](#drill-bit)
-- [<font size=3><b>drill-case </b></font>:](#drill-case)
-- [<font size=3><b>end_cap(fillet,f=-1) </b></font>: for giving fillet at the end of a path_extruded solid, factor 'f' can be -1 or 1 depending on which side fillet needs to be created](#end_cap)
-- [<font size=3><b>equidistant_path(path,s=10) </b></font>: divides a path in to equally spaced points](#equidistant_path)
-- [<font size=3><b>equidistant_pathc(path,s=10) </b></font>: divides a closed path in to equally spaced points](#equidistant_pathc)
-- [<font size=3><b>equivalent_rot_axis(r1=[]) </b></font>: function returns an equivalent axis for rotation and angle of rotation for a sequence of rotations given by list 'r1'](#equivalent_rot_axis)
-- [<font size=3><b>example-of-rounding </b></font>:](#example-of-rounding)
-- [<font size=3><b>exclude_points(list1,list_to_exclude) </b></font>: function to remove points from a list](#exclude_points)
-- [<font size=3><b>extrude_sol2path(sec,path1,path2) </b></font>: extrude a solid to a different path, "sec" and "path1" defines the original solid, "path2" defines the path where the shape of the original solid to be extruded](#extrude_sol2path)
-- [<font size=3><b>few rounding strategies </b></font>: ](#few-rounding-strategies)
-- [<font size=3><b>fillet explanation </b></font>:](#fillet-explanation)
-- [<font size=3><b>fillet_2cir(r1,r2,c1,c2,r,s=50) </b></font>: fillet between 2 circles with radius 'r1' and 'r2' and center points 'c1' and 'c2' and 'r' is the radius of the fillet](#fillet_2cir)
-- [<font size=3><b>fillet_3p_3d_cp(p0,p1,p2,r) </b></font>: center point 'cp' of the fillet with 3 known points 'p0,p1,p2' in 3d space. 'r' is the radius of fillet](#fillet_3p_3d_cp)
-- [<font size=3><b>fillet_3p_3d(p0,p1,p2,r,s) </b></font>: fillet with 3 known points 'p0,p1,p2' in 3d space](#fillet_3p_3d)
-- [<font size=3><b>fillet_l_cir(line=[],cir1=[],fillet_radius=1,s=20) </b></font>: function to draw fillet between a line and a circle](#fillet_l_cir)
-- [<font size=3><b>fillet_sol2sol_co(p=[],p1=[],r=1,s=10,o=0,f=1.8) </b></font>:](#fillet_sol2sol_co)
-- [<font size=3><b>fillet_sol2sol(p=[],p1=[],r=1,s=10,o=0,f=1.8) </b></font>: function to calculate fillet at the intersection point of 2 solids, 'p': solid 1, 'p1': solid 2, 'r': radius of the fillet, 's': number of segments in the fillet, more number of segments will give finer finish, 'o': option '0' produces fillet in outer side of the intersection and '1' in the inner side of the intersections](#fillet_sol2sol(surf1,sol1,r,s,o))
-- [<font size=3><b>fillet_surf2sol_co(p=[],p1=[],r=1,s=10,o=0,f=1.8) </b></font>: fillet with changed orientation](#fillet_surf2sol_co)
-- [<font size=3><b>fillet_surf2sol(p=[],p1=[],r=1,s=10,o=0,f=1.8) </b></font>: for definitions refer function fillet_sol2sol](#fillet_surf2sol)
-- [<font size=3><b>filleto_2cir(r1,r2,c1,c2,r,s=50) </b></font>: fillet between 2 circles with radius 'r1' and 'r2' and center points 'c1' and 'c2' and 'r' is the radius of the fillet. This is an open fillet where first or the second fillet can be called based on requirement](#filleto_2cir)
-- [<font size=3><b>flip(sec) </b></font>: flips the sequence of a list or list of points](#flip)
-- [<font size=3><b>gcd(a,b) </b></font>: calculates greatest common divisor for 2 numbers](#gcd)
-- [<font size=3><b>glass-model </b></font>:](#glass-model)
-- [<font size=3><b>handling-trolley </b></font>:](#handling-trolley)
-- [<font size=3><b>helix(radius=10,pitch=10, number_of_coils=1, step_angle=1) </b></font>: creates helix](#helix)
-- [<font size=3><b>honeycomb(r,n1,n2) </b></font>: function to draw a honeycomb structure with radius 'r', n1: number of hexagons in 1 layer, n2: number of layers](#honeycomb)
-- [<font size=3><b>i_line_planes(p1,p2)</b></font>: intersection line between 2 planes 'p1' and 'p2'](#i_line_planes)
-- [<font size=3><b>i_p_n(sol,i_p) </b></font>: calculates normal at the intersection points, sol: solid on which the normal is required, i_p: list of intersection points between 2 solids](#i_p_p)
-- [<font size=3><b>i_p_p(sol,i_p,r) </b></font>: function to project the intersection point on the cutting lines based on the distance 'r'](#i_p_p)
-- [<font size=3><b>i_p_t(path) </b></font>: function to calculate tangent vectors to a given path](#i_p_p)
-- [<font size=3><b>intersections(segments) </b></font>: calculates the intersections of adjacent line segments only](#intersections)
-- [<font size=3><b>ip_sol2line(sol,line) </b></font>: function to calculate intersection point between a 3d solid and a line. "sol" is the 3d object which is intersected with a "line". in case there are more than 1 intersections of the line with the solid/ prism ip(sol,line)[0] will give the first intersection point and ip(sol,line)[-1] will give the last intersection point](#ip_sol2line)
-- [<font size=3><b>ip_sol2sol(sol,sol1,i=0) </b></font>: function to find the intersection point between 2 solids. this function is to be used where the cutting lines of sol1 are intersecting sol at more than 1 times.sol: solid which is intersected. sol1: this intersects the solid 'sol'. i: if the first intersection points of all the cutting lines are to be considered, value of i should be '0'. if the last intersection points of all the cutting lines are to be considered, value of 'i' should be set to '-1'. if all the intersection points are required, value of 'i' should be set to 'all](#ip_sol2sol)
-- [<font size=3><b>ip(prism,prism1,side=-1)</b></font>: function to calculate intersection point between two 3d prisms. "prism" is the 3d object which is intersected with "prism1". side: when a ray intersects a solid it can intersect at 2 locations, if the ray is travelling from outside, in that case if '0' is given meaning only the first intersection point is considered, and in case '-1' is given meaning the last intersection point will be considered.](#ip(prism,prism1))
-- [<font size=3><b>ipf(prism,prism1,r,s,o=0) </b></font>: ](#ipf(prism,prism1,r,s,o=0))
-- [<font size=3><b>iterative-approach-towards-creating-fillets </b></font>:](#iterative-approach-towards-creating-fillets)
-- [<font size=3><b>l_cir_ip(line,cir) </b></font>: line circle intersection point](#l_cir_ip)
-- [<font size=3><b>l_len(l) </b></font>: calculates length of a line 'l'](#l_len)
-- [<font size=3><b>l_lenv_o(l) </b></font>: calculates sum of lengths of all the segments in a line 'l' considering the section is open](#l_lenv_o)
-- [<font size=3><b>l_lenv(l) </b></font>: calculates sum of lengths of all the segments in a line 'l' considering the section is closed](#l_lenv)
-- [<font size=3><b>l_sec_ip(line,sec) </b></font>: line and section intersection point](#l_sec_ip)
-- [<font size=3><b>lamp </b></font>:](#lamp)
-- [<font size=3><b>lcm </b></font>: calculates least common multiple for 2 numbers](#lcm)
-- [<font size=3><b>lexicographic_sort_xy(p) </b></font>: function sorts the points list 'p' first with x and then with y smallest to largest ](#lexicographic_sort_xy)
-- [<font size=3><b>lexicographic_sort_yx(p) </b></font>: function sorts the points list 'p' first with y and then with x smallest to largest ](#lexicographic_sort_yx)
-- [<font size=3><b>linear_extrude(sec,h=1,a=0,steps=1) </b></font>: function to linear extrude a section where, sec: section to extrude, h: height of the extrusion, a: angle of twist while extruding, steps: number of steps in each angular extrusion](#linear_extrude)
-- [<font size=3><b>list_r(sec) </b></font>: function list the corner radiuses of a given section (only where the radius is specified)](#list_r)
-- [<font size=3><b>ls(line,n)</b></font>: plots 'n' points in a straight line](#ls(line,n))
-- [<font size=3><b>m_points_o(sec,sl=20) </b></font>: multiple points within straight lines of a open section 'sec' with equal segment length 'sl' in the straight line segments](#m_points_o)
-- [<font size=3><b>m_points(sec,sl=20) </b></font>: multiple points within straight lines of a closed section 'sec' with equal segment length 'sl' in the straight line segments](#m_points)
-- [<font size=3><b>m_points1(sec,s,d=.25)</b></font>: multiple points with in the straight lines in the closed section 'sec'. 's' is the number of segments between each straight line](#m_points1)
-- [<font size=3><b>m10 </b></font>:](#m10)
-- [<font size=3><b>m35 </b></font>:](#m35)
-- [<font size=3><b>m39 </b></font>:](#m39)
-- [<font size=3><b>max_r(sec) </b></font>: finds the maximum radius of a given closed section](#max_r(sec))
-- [<font size=3><b>mobile-phone-stand </b></font>:](#mobile-phone-stand)
-- [<font size=3><b>multiple_sec_extrude(path_points=[],radiuses_list=[],sections_list=[],option=0,s=10)</b></font>: path_points: are the points at which sections needs to be placed,radiuses: radius required at each path_point. this can be '0' in case no radius required in the path, sections_list= list of sections required at each path_points. same section can be provided for various path_points as well, option: can be '0' in case the number of points in each section do not match or '1' in case number of points for each section are same, s: in case value of radiuses is provided 's' is the number of segments in that path curve](#multiple_sec_extrude)
-- [<font size=3><b>normals_along_path </b></font>:](#tangents_along_path)
-- [<font size=3><b>nv(p) </b></font>: finds the normal vector for a given points in a 3d plane](#nv)
-- [<font size=3><b>o_p_p(sol,i_p,d)</b></font>: calculates projected points on the surface of a solid , sol: solid on which the points to be projected, i_p: list of points in 3d space near the solid, d: approximate distance of the points from the surface, specifying too big distance , may create multiple projection of the same point on the solid](#i_p_p)
-- [<font size=3><b>o_solid(nv=[0,0,1],sec=[],thickness=10,trns1=0,trns2=0,trns3=0, theta=[0,0,0]) </b></font>: function for defining a solid with any defined section. solid gets oriented as per the defined normal vector, nv: normal vector for defining plane orientation of the section, sec: cross section of the solid, thickness: thickness or height of the solid, trns1: translate the solid in the direction of normal vector 'nv', trns2: translate the solid in the direction 'right' to the normal vector 'nv', trns3: translate the solid in the direction 'up' to the normal vector 'nv', '-ve' values given to the trns1,trns2,trns3 will translate the solid in the reverse direction , theta: rotate the section around axis  fox example if nv is [1,0,0] or x-axis, the sequence of rotation will be x, y ,z axis](#o_solid)
-- [<font size=3><b>offset_3d(sec,d) </b></font>: offsets an enclosed section in 3d space, in case the section is in 1 plane, sec: section in 3d space, d: offset distance -ve sign means inner offset and +ve sign is outer offset](#offset_3d)
-- [<font size=3><b>offset_points_ccw(sec,r)</b></font>: function to offset only those points which are counter clockwise ](#offset_points_ccw)
-- [<font size=3><b>offset_points_cw(sec,r) </b></font>: function to offset only those points which are clockwise ](#offset_points_cw)
-- [<font size=3><b>offset_points(sec,r) </b></font>: function to calculate offset of a list of 2d points. in defining sections, providing corner radius is a must](#offset_points)
-- [<font size=3><b>offset_seg_cw(sec,r) </b></font>: function offsets the segment only when the point is clockwise](#offset_seg_cw)
-- [<font size=3><b>offset_segv(sec,d) </b></font>: function makes the segments of the original section and offset each segment by a distance 'd'](#offset_segv)
-- [<font size=3><b>offset(sec,r) </b></font>: calculates offset for a section 'sec' by amount 'r'](#offset)
-- [<font size=3><b>orthos_along_path(path,scale=1) </b></font>:](#tangents_along_path)
-- [<font size=3><b>p_cir_t(p,cir) </b></font>: point to circle tangent line (point should be outside the circle)](#p_cir_t)
-- [<font size=3><b>pa2pb(path,zval) </b></font>: function to match the path to extrude points to the z-values of a solid to extrude along the path](#pa2pb)
-- [<font size=3><b>path_extrude_closed(sec,path,twist=0) </b></font>: function to extrude a closed section to a closed path. closed path means the path provided has it's first and the last point same example a circle](#path_extrude_closed)
-- [<font size=3><b>path_extrude_open(sec,path,twist=0)</b></font>: function to extrude a closed section to an open path. twist can be set either to '0' or '1' depending on the shape produced](#path_extrude_open)
-- [<font size=3><b>path_extrude(sec,path)</b></font>: function to extrude a section 'sec' along a open path 'path'](#path_extrude(sec,path))
-- [<font size=3><b>path_extrude2msec(sec_list,path) </b></font>: function to extrude multiple sections 'sec_list' along an open path 'path'. number of sections in the 'sec_list' >= len(path)](#path_extrude2msec)
-- [<font size=3><b>path_extrudec(sec,path) </b></font>: function to extrude a section 'sec' along a closed loop path 'path'](#path_extrudec(sec,path))
-- [<font size=3><b>path_offset_n(sec,r) </b></font>: function to offset a 'path' by 'r' distance](#path_offset_n)
-- [<font size=3><b>path_offset(path,d) </b></font>: function to offset a 'path' by 'd' distance](#path_offset)
-- [<font size=3><b>path2path1(path1,path) </b></font> : function to match the points of path1 with path. i.e. path1 is independent variable and path is dependent variable](#path2path1)
-- [<font size=3><b>pies1(sec,pnts) </b></font>: function to find points 'pnts' which are inside an enclosed section 'sec'](#pies1)
-- [<font size=3><b>plane(nv,radius) </b></font>: plane defined by normal 'nv' and 'radius'](#plane)
-- [<font size=3><b>pntsnfaces(bead2) </b></font>: function returns points and faces of a prism](#pntsnfaces)
-- [<font size=3><b>ppesec(p0,sec)</b></font>: point's projection on an enclosed 3d section](#ppesec)
-- [<font size=3><b>ppplane(p0,v1,loc) </b></font>: function to find projected points of a given list of points 'p0' on a plane defined by normal'v1' and location 'loc'](#ppplane)
-- [<font size=3><b>prism(sec,path) </b></font>: function to make a prism with combination of 2d section and 2d path](#prism)
-- [<font size=3><b>prism1(sec,path,s=100,sp=0) </b></font>: produces a prism with each section divided in 's' number of points. sp: this gives a flexibility of defining the starting point of the section](#prism1)
-- [<font size=3><b>prism2(sec,path,s=100,sp=0) </b></font>: similar to prism1 only order of offset is changed](#prism2)
-- [<font size=3><b>pts(p) </b></font>: calculates the cumulative sum of 2d list of points 'p'](#pts)
-- [<font size=3><b>pts1(p)</b></font>: 'p' is a list of points. function calculates the cumulative sum of x,y values in the list while z value remains the same. this is mainly used in function cr(pl,s).](#pts1)
-- [<font size=3><b>q_rot(s,pl) </b></font>: function to rotate a group of points "pl" around a series of axis with defined angles ](#q_rot)
-- [<font size=3><b>q(vector=[1,0,0],point=[0,5,0],theta=0) </b></font>: function to rotate a point around a vector(axis) with angle theta](#q(vector=[1,0,0],point=[0,5,0],theta=0))
-- [<font size=3><b>r_sec(r1,r2,cp1,cp2) </b></font>: creates a rounded section around a line defined by points 'cp1' and 'cp2'. radius around 'cp1' is 'r1' and radius around 'cp2' is 'r2'](#r_sec)
-- [<font size=3><b>rm(theta) </b></font>: rotation matrix to rotate any line by an angle theta](#rm(theta))
-- [<font size=3><b>rounded-star </b></font>: ](#rounded-star)
-- [<font size=3><b>rounding-various-rounded-cubes </b></font> :](#rounding-various-rounded-cubes)
-- [<font size=3><b>rsz2d(sec,rsz) </b></font>: function to resize a 2d section to dimensions 'rsz'. resized section will be placed on bottom center of the original section](#rsz2d)
-- [<font size=3><b>rsz2dc(sec,rsz) </b></font>: function to resize a 2d section to dimensions 'rsz'. resized section will be placed in center of the original section](#rsz2dc)
-- [<font size=3><b>rsz3d(prism,rsz) </b></font>: function to resize a 'prism' to dimensions 'rsz'. bottom left corner of both the prisms would be same](#rsz3d)
-- [<font size=3><b>rsz3dc(prism,rsz) </b></font>: function to resize a 'prism' to dimensions 'rsz'. resized prism will be placed in the center of the original prism or center point of both the prisms will be same](#rsz3dc)
-- [<font size=3><b>s_int(s) </b></font>: calulates the self intersection points of a list of line segments 's'. it also picks the points in case the 2 lines are just connected at 1 point and are not crossing](#s_int)
-- [<font size=3><b>s_int1(s)</b></font>: calcultes the self intersecting segments such that there is a complete intersection and not only end points touching](#s_int1)
-- [<font size=3><b>samsung-tab-s6-holder </b></font>: ](#samsung-tab-s6-holder)
-- [<font size=3><b>scl2d_c(sec,sl) </b></font>: scale a 2d section such that the center of original and scaled section is same](#scl2d_c(sec,sl))
-- [<font size=3><b>scl2d(sec,sl)</b></font>: scale a 2d section to a scaling factor 'sl'](#scl2d(sec,sl))
-- [<font size=3><b>scl3d(p,s) </b></font>: scale any 3d prism to a scaling factor 's'](#scl3d(p,s))
-- [<font size=3><b>sec2vector(v1=[1,0,0],sec=[]) </b></font>: function to align a section 'sec' with a vector 'v1'](#sec2vector)
-- [<font size=3><b>sl_int(sec,line) </b></font>: function to find intersection between an enclosed section in 3d space and a line](#sl_int)
-- [<font size=3><b>slice_sol(sol,n=10)</b></font>: function to slice a solid with 'n' intermediate steps](#slice_sol)
-- [<font size=3><b>sol2vector(v1=[],sol=[],loc=[0,0,0])</b></font>: orients a solid as per a given vector](#sol2vector)
-- [<font size=3><b>sort_points(sec,list1) </b></font>: function picks the nearest point of a section from a reference section and matches the length of points for the 2 compared sections](#sort_points)
-- [<font size=3><b>sphere(r=0,cp=[0,0,0],s=50) </b></font>: function to draw sphere with radius 'r' , center point 'cp' and number of segments 's'](#sphere)
-- [<font size=3><b>sphere-through-parameteric-equation </b></font>: ](#sphere-through-parameteric-equation)
-- [<font size=3><b>sphere-with-pocket </b></font>: ](#sphere-with-pocket)
-- [<font size=3><b>spline_curve(p0,n=10,f=1) </b></font>: cubic spline curve based on the bezier considering 3 points. p0: control points. n: number of points between each 3 points. f: is a factor which an integer, lower values will make the spline sharp and higher values will be more curvy](#spline-curve)
-- [<font size=3><b>squircle </b></font>: ](#squircle)
-- [<font size=3><b>sunflower </b></font>: ](#sunflower)
-- [<font size=3><b>surf_base(surf,h=0) </b></font>: creates a solid from any surface, 'h' is the height of the base of the surface](#surf_base)
-- [<font size=3><b>surf_extrude(sec,path) </b></font>: extrudes an open section 'sec' to a 3d 'path' to create surface](#surf_extrude)
-- [<font size=3><b>surf_extrudef(surf,t=-.05) </b></font>: surface with a polyline 2d sketch and a 3d path. thickness of the surface can be set with parameter "t".  positive and negative value creates thickness towards +z and -z directions respectively](#surf_extrudef)
-- [<font size=3><b>surf_offset(sec,d) </b></font>: function to offset the surface 'sec' by a distance 'd'](#surf_offset)
-- [<font size=3><b>surface_for_fillet(sol1=[],sol2=[],factor1=50,factor2=10,factor3=1,factor4=100,dia=40)</b></font>: sol1: Solid on which the surface needs to be created. sol2: Intersecting solid. factor1: number of segments in the circle. factor2: number of layers or slices of surface. factor3: decides the size of the surface lower value means bigger size. value can be set between 1 to any number. factor4: any high number should be ok like maybe 100 or greater, basically greater than the bounding box dimension of the "sol1". dia: diameter around the solid 2 where surfavce needs to be created](#surface_for_fillet)
-- [<font size=3><b>surface_offset_sol(v,f2,t=-1) </b></font>: function to draw a solid by offsetting the surface. v and f2 are the vertices and faces of the surface and t is the thickness of the surface.'t' can be given any number - or +](#surface_offset_sol)
-- [<font size=3><b>swp_prism_h(prism_big,prism_small) </b></font>: creats a hollow prism with 2 similar prisms (1 big and 1 smaller)](#swp_prism_h)
-- [<font size=3><b>t_cir_tarc(r1,r2,cp1,cp2,r,side=0,s=50) </b></font>: function draws a arc which is tangent to 2 circles defined by radiuses 'r1' and 'r2' and center points 'cp1' and 'cp2'. 's' is the number of segments of the tangent arc. 'r' is the radius of the tangent arc (it should be >= (r1+r2+center distance of 2 circles)/2). 'side' there are 2 sides of the circles where the arc could be created defined by '0' and '1'](#t_cir_tarc)
-- [<font size=3><b>tangents_along_path(path,scale=1) </b></font>:](#tangents_along_path)
-- [<font size=3><b>tcct(r1,r2,cp1,cp2,cw=-1) </b></font>: two circle cross tangent](#tcct)
-- [<font size=3><b>tctp(r1,r2,cp1,cp2) </b></font>: 2 circle tangent points (one side) r1 and r2 are the radius of 2 circles and cp1 and cp2 are the center points](#tctp(r1,r2,cp1,cp2))
-- [<font size=3><b>tctpf(r1,r2,cp1,cp2) </b></font>: 2 circle tangent point full (both the sides)](#tctpf(r1,r2,cp1,cp2))
-- [<font size=3><b>torus-through-parameteric-equation </b></font>:](#torus-through-parameteric-equation)
-- [<font size=3><b>translate(p,sec) </b></font>: translates a prism or section by [x,y,z] distance](#translate)
-- [<font size=3><b>v_sec_extrude(sec,path,o) </b></font>: extrude a section 'sec' through a path 'path' . section will vary from start to end such that at the end the section will be offset by 'o' distance](#v_sec_extrude)
-- [<font size=3><b>variation-in-path_extrude </b></font>: ](#variation-in-path_extrude)
-- [<font size=3><b>vnf1(surf) </b></font>: function calculates vertices and faces for a given surface](#vnf1)
-- [<font size=3><b>vsp_extrude(sec,extrude_path, shape_path)</b></font>: function variable section and path extrude. sec: section to extrude. extrude_path: is the path on which the section needs to be extruded. shape_path: sculpting path. extrude path should always be a little longer than the sculpting shape](#vsp_extrude)
-- [<font size=3><b>wavy-box </b></font>: ](#wavy-box)
-- [<font size=3><b>wrap_around </b></font>: complex function see the example to understand](#wrap_around)
+- <font size=3><b>4W-wheel </b></font>: 4-wheeler wheel concept designed in openscad
+- <font size=3><b>align_sec_1(sec1,sec2)</b></font>: align the 2 sections with same number of points by sequentially changing the start point of a section w.r.t. other section
+- <font size=3><b>align_sec(sec1,sec2,ang=10) </b></font>: align 2 sections by rotating 1 section w.r.t. other section. 'ang' is the minimum angle of rotation
+- <font size=3><b>align_sol_1(sol)</b></font>: same a align_sec_1 but for a solid with multiple slices
+- <font size=3><b>align_sol(sol,ang=10) </b></font>: same as align_sec but for solid with multiple slices
+- <font size=3><b>ang_2lineccw(p0,p1,p2) </b></font>: ccw angle of the line p0p2 from base line p0p1
+- <font size=3><b>ang_2linecw(p0,p1,p2) </b></font>: cw angle of the line p0p2 from base line p0p1
+- <font size=3><b>ang(x,y)</b></font>: calculates the angle with base(x) and perpendicular(y) distances. if x<0 and y>0 the angle will be 90<x<180
+- <font size=3><b>another-approach-to-resurface </b></font>:
+- <font size=3><b>arc_2p_3d_cp(n1,p0,p1,r,cw=1) </b></font>: finds center point of the arc with 2 points and a normal
+- <font size=3><b>arc_2p_3d(n1,p0,p1,r,cw=1,s=20) </b></font>: draws an arc with 2 points and normal in 3d space
+- <font size=3><b>arc_2p_cp(p1,p2,r,cw=-1) </b></font>: calculates the center point of an arc based on 2 given points, cw or ccw dirctions are important to calculate the correct center point
+- <font size=3><b>arc_2p(p1,p2,r,cw=1,s=20)</b></font>: calculates arc with 2 given points.cw or ccw will change the arc, also this generates the shortest distance arc
+- <font size=3><b>arc_3d(v=[0,0,1
+- <font size=3><b>arc_3p_3d(points,s=20) </b></font>: draws an arc through the 3 points list. 's' is the number of segments of the circle
+- <font size=3><b>arc_3p(p1,p2,p3,s=30)</b></font>: function to draw arc with 3 known points 'p1','p2','p3'. 's' is the number of segments of the arc
+- <font size=3><b>arc_long_2p_3d(n1,p0,p1,r,cw=1,s=20) </b></font>: draws a long arc with 2 points and normal
+- <font size=3><b>arc_long_2p(p1,p2,r,cw=1,s=20)</b></font>: long arc with 2 points 'p1,p2' with radius 'r' and with orientation clockwise (1) or counterclock wise(-1)
+- <font size=3><b>arc(radius=0,start_angle=0,end_angle=0,cp=[0,0
+- <font size=3><b>artifact </b></font>:
+- <font size=3><b>axis_rot_1(sol,ax1,loc1,theta)</b></font>: rotate a solid on any pivot point 'loc1' with axis of rotation 'ax1' by an angle 'theta'
+- <font size=3><b>axis_rot_o(axis,solid,angle)</b></font>: rotate a solid around an axis considering the solid is centered at origin
+- <font size=3><b>axis_rot(axis,solid,angle)</b></font>: rotate a solid around an axis
+- <font size=3><b>back-camera-clamp </b></font>:
+- <font size=3><b>ball-bearing </b></font>:
+- <font size=3><b>bb(prism)</b></font>: function to find the bounding box dimensions of a prism
+- <font size=3><b>bezier(p,s=10)</b></font>: bezier curve defined by points 'p' and number of segments 's'
+- <font size=3><b>bottle-with-cut-design </b></font>:
+- <font size=3><b>business-card-holder </b></font>:
+- <font size=3><b>c_hull(pnt)</b></font>: function to calculate convex hull for a list of points 'pnt'
+- <font size=3><b>c2ro_(sol,s)</b></font>: change the orientation of points of a cylinder from circular to rectangular orientation. 'sol': is a cylindrical type 3d shape. 's': number of segments required between each straight line segments
+- <font size=3><b>c2ro(sol,s) </b></font>: change the orientation of points of a cylinder from circular to rectangular orientation. 'sol': is a cylindrical type 3d shape. 's': number of segments required between each straight line segments
+- <font size=3><b>c2t3(p) </b></font>: function to convert 2d to 3d, it just adds the z-coordinate to the points list
+- <font size=3><b>c3t2(a)</b></font>: function to convert 3d to 2d, it just removes the z-coordinate from the points list
+- <font size=3><b>cam-profle </b></font>:
+- <font size=3><b>chimney-panel-support </b></font>:
+- <font size=3><b>cir_2p(p1,p2,r,cw=1,s=20) </b></font>: circle with 2 points 'p1,p2' with radius 'r' and with orientation clockwise (1) or counterclock wise(-1)
+- <font size=3><b>cir_3p_3d(points,s=20)</b></font>: draws a circle through the 3 points list. 's' is the number of segments of the circle
+- <font size=3><b>cir_3p(p1,p2,p3,s=30)</b></font>: function to draw circle with 3 known points 'p1','p2','p3'. 's' is the number of segments of the circle
+- <font size=3><b>cir_p_t(cir,p)</b></font>: circle to point tangent line (point should be outside the circle)
+- <font size=3><b>circle(r,cp=[0,0
+- <font size=3><b>coil-example </b></font>:
+- <font size=3><b>concave_hull(p_l,k=3)</b></font>:calculate the concave hull of a random list of points. larger number for 'k' will give smoother shape
+- <font size=3><b>cone-through-parameteric-equation </b></font>:
+- <font size=3><b>convert_3lines2fillet_closed(pnt1,pnt2,pnt3,f=1.9,s=10) </b></font>: Develops a fillet with 3 list of points (pnt1,pnt2,pnt3) in 3d space, f: is a factor which can be reduced to 1.5 in case of self intersection observed, s: number of segments in the fillet, increase the segments in case finer model is required
+- <font size=3><b>convert_3lines2fillet(pnt1,pnt2,pnt3,f=1.9,s=10) </b></font>: Develops a fillet with 3 list of points (pnt1,pnt2,pnt3) in 3d space, f: is a factor which can be reduced to 1.5 in case of self intersection observed, s: number of segments in the fillet, increase the segments in case finer model is required
+- <font size=3><b>convert_secv(sec) </b></font>: function removes all the radiuses from the section 'sec' where points are ccw
+- <font size=3><b>convert_secv1(sec) </b></font>: function removes all the radiuses from the section 'sec'
+- <font size=3><b>convert_secv2(sec,d) </b></font>: function removes all the radiuses from the section 'sec' where points are cw. 'd' should be > the maximum radius at cw corner to give the right results
+- <font size=3><b>convex_hull(pnts)</b></font>: calculates convex hull for a list of points 'pnts'
+- <font size=3><b>convex(sec) </b></font>: function to check whether a section is convex or not
+- <font size=3><b>cp_3p(p1,p2,p3) </b></font>: function to calculate center point of a circle created from 3 known points 'p1','p2','p3'
+- <font size=3><b>cp_arc(arc1) </b></font>: function returns the center point of a given circle or arc
+- <font size=3><b>cp_cir_3d(cir) </b></font>: center point of circle with atleast 3 known list of 'points' in 3d space
+- <font size=3><b>cpo(prism) </b></font>: function to change the orientation of the points of the prism
+- <font size=3><b>cr_3d(p,s=5) </b></font>: Corner radius 3d where 'p' are the list of points (turtle movement) and 's' is number of segments for each arc
+- <font size=3><b>cr(pl,s=20) </b></font>: function to create section with corner radiuses
+- <font size=3><b>cs1(sec,d)</b></font>: creates a cleaning section for removing excess points for offseting a section 'sec' with offset distance 'd'
+- <font size=3><b>cube(s,center=False) </b></font>: function to draw cube with size 's'
+- <font size=3><b>cut_plane(nv=[0,0,1
+- <font size=3><b>cw(sec) </b></font>: function to identify if an enclosed section is clockwise(cw) or counterclockwise(ccw). this returns 1 if section is clockwise and -1 if it is counterclockwise
+- <font size=3><b>cwv(sec) </b></font>: function to identify whether each point in a section is clockwise or counter clockwise.
+- <font size=3><b>cylinder(r1=1,r2=1,h=1,cp=[0,0
+- <font size=3><b>cylinder-with-rectangular-pocket </b></font>:
+- <font size=3><b>cylinder-with-star-pocket </b></font>:
+- <font size=3><b>cytz(path)</b></font>: converts 'y' points to 'z' points in a 2d list of points
+- <font size=3><b>drill-bit </b></font>:
+- <font size=3><b>drill-case </b></font>:
+- <font size=3><b>end_cap(fillet,f=-1) </b></font>: for giving fillet at the end of a path_extruded solid, factor 'f' can be -1 or 1 depending on which side fillet needs to be created
+- <font size=3><b>equidistant_path(path,s=10) </b></font>: divides a path in to equally spaced points
+- <font size=3><b>equidistant_pathc(path,s=10) </b></font>: divides a closed path in to equally spaced points
+- <font size=3><b>equivalent_rot_axis(r1=[
+- <font size=3><b>example-of-rounding </b></font>:
+- <font size=3><b>exclude_points(list1,list_to_exclude) </b></font>: function to remove points from a list
+- <font size=3><b>extrude_sol2path(sec,path1,path2) </b></font>: extrude a solid to a different path, "sec" and "path1" defines the original solid, "path2" defines the path where the shape of the original solid to be extruded
+- <font size=3><b>few rounding strategies </b></font>:
+- <font size=3><b>fillet explanation </b></font>:
+- <font size=3><b>fillet_2cir(r1,r2,c1,c2,r,s=50) </b></font>: fillet between 2 circles with radius 'r1' and 'r2' and center points 'c1' and 'c2' and 'r' is the radius of the fillet
+- <font size=3><b>fillet_3p_3d_cp(p0,p1,p2,r) </b></font>: center point 'cp' of the fillet with 3 known points 'p0,p1,p2' in 3d space. 'r' is the radius of fillet
+- <font size=3><b>fillet_3p_3d(p0,p1,p2,r,s) </b></font>: fillet with 3 known points 'p0,p1,p2' in 3d space
+- <font size=3><b>fillet_l_cir(line=[
+- <font size=3><b>fillet_sol2sol_co(p=[
+- <font size=3><b>fillet_sol2sol(p=[
+- <font size=3><b>fillet_surf2sol_co(p=[
+- <font size=3><b>fillet_surf2sol(p=[
+- <font size=3><b>filleto_2cir(r1,r2,c1,c2,r,s=50) </b></font>: fillet between 2 circles with radius 'r1' and 'r2' and center points 'c1' and 'c2' and 'r' is the radius of the fillet. This is an open fillet where first or the second fillet can be called based on requirement
+- <font size=3><b>flip(sec) </b></font>: flips the sequence of a list or list of points
+- <font size=3><b>gcd(a,b) </b></font>: calculates greatest common divisor for 2 numbers
+- <font size=3><b>glass-model </b></font>:
+- <font size=3><b>handling-trolley </b></font>:
+- <font size=3><b>helix(radius=10,pitch=10, number_of_coils=1, step_angle=1) </b></font>: creates helix
+- <font size=3><b>honeycomb(r,n1,n2) </b></font>: function to draw a honeycomb structure with radius 'r', n1: number of hexagons in 1 layer, n2: number of layers
+- <font size=3><b>i_line_planes(p1,p2)</b></font>: intersection line between 2 planes 'p1' and 'p2'
+- <font size=3><b>i_p_n(sol,i_p) </b></font>: calculates normal at the intersection points, sol: solid on which the normal is required, i_p: list of intersection points between 2 solids
+- <font size=3><b>i_p_p(sol,i_p,r) </b></font>: function to project the intersection point on the cutting lines based on the distance 'r'
+- <font size=3><b>i_p_t(path) </b></font>: function to calculate tangent vectors to a given path
+- <font size=3><b>intersections(segments) </b></font>: calculates the intersections of adjacent line segments only
+- <font size=3><b>ip_sol2line(sol,line) </b></font>: function to calculate intersection point between a 3d solid and a line. "sol" is the 3d object which is intersected with a "line". in case there are more than 1 intersections of the line with the solid/ prism ip(sol,line)[0
+- <font size=3><b>ip_sol2sol(sol,sol1,i=0) </b></font>: function to find the intersection point between 2 solids. this function is to be used where the cutting lines of sol1 are intersecting sol at more than 1 times.sol: solid which is intersected. sol1: this intersects the solid 'sol'. i: if the first intersection points of all the cutting lines are to be considered, value of i should be '0'. if the last intersection points of all the cutting lines are to be considered, value of 'i' should be set to '-1'. if all the intersection points are required, value of 'i' should be set to 'all
+- <font size=3><b>ip_triangle(sol1,p0) </b></font>: finds the trianle where the intersection point "p0" lies in a solid  "sol1"
+- <font size=3><b>ip(prism,prism1,side=-1)</b></font>: function to calculate intersection point between two 3d prisms. "prism" is the 3d object which is intersected with "prism1". side: when a ray intersects a solid it can intersect at 2 locations, if the ray is travelling from outside, in that case if '0' is given meaning only the first intersection point is considered, and in case '-1' is given meaning the last intersection point will be considered.
+- <font size=3><b>ipf(prism,prism1,r,s,o=0) </b></font>:
+- <font size=3><b>iterative-approach-towards-creating-fillets </b></font>:
+- <font size=3><b>l_cir_ip(line,cir) </b></font>: line circle intersection point
+- <font size=3><b>l_len(l) </b></font>: calculates length of a line 'l'
+- <font size=3><b>l_lenv_o(l) </b></font>: calculates sum of lengths of all the segments in a line 'l' considering the section is open
+- <font size=3><b>l_lenv(l) </b></font>: calculates sum of lengths of all the segments in a line 'l' considering the section is closed
+- <font size=3><b>l_sec_ip(line,sec) </b></font>: line and section intersection point
+- <font size=3><b>lamp </b></font>:
+- <font size=3><b>lcm </b></font>: calculates least common multiple for 2 numbers
+- <font size=3><b>lexicographic_sort_xy(p) </b></font>: function sorts the points list 'p' first with x and then with y smallest to largest
+- <font size=3><b>lexicographic_sort_yx(p) </b></font>: function sorts the points list 'p' first with y and then with x smallest to largest
+- <font size=3><b>linear_extrude(sec,h=1,a=0,steps=1) </b></font>: function to linear extrude a section where, sec: section to extrude, h: height of the extrusion, a: angle of twist while extruding, steps: number of steps in each angular extrusion
+- <font size=3><b>list_r(sec) </b></font>: function list the corner radiuses of a given section (only where the radius is specified)
+- <font size=3><b>ls(line,n)</b></font>: plots 'n' points in a straight line
+- <font size=3><b>m_points_o(sec,sl=20) </b></font>: multiple points within straight lines of a open section 'sec' with equal segment length 'sl' in the straight line segments
+- <font size=3><b>m_points(sec,sl=20) </b></font>: multiple points within straight lines of a closed section 'sec' with equal segment length 'sl' in the straight line segments
+- <font size=3><b>m_points1(sec,s,d=.25)</b></font>: multiple points with in the straight lines in the closed section 'sec'. 's' is the number of segments between each straight line
+- <font size=3><b>m10 </b></font>:
+- <font size=3><b>m35 </b></font>:
+- <font size=3><b>m39 </b></font>:
+- <font size=3><b>max_r(sec) </b></font>: finds the maximum radius of a given closed section
+- <font size=3><b>mobile-phone-stand </b></font>:
+- <font size=3><b>multiple_sec_extrude(path_points=[
+- <font size=3><b>normals_along_path </b></font>:
+- <font size=3><b>nv(p) </b></font>: finds the normal vector for a given points in a 3d plane
+- <font size=3><b>o_p_p(sol,i_p,d)</b></font>: calculates projected points on the surface of a solid , sol: solid on which the points to be projected, i_p: list of points in 3d space near the solid, d: approximate distance of the points from the surface, specifying too big distance , may create multiple projection of the same point on the solid
+- <font size=3><b>o_solid(nv=[0,0,1
+- <font size=3><b>offset_3d(sec,d) </b></font>: offsets an enclosed section in 3d space, in case the section is in 1 plane, sec: section in 3d space, d: offset distance -ve sign means inner offset and +ve sign is outer offset
+- <font size=3><b>offset_points_ccw(sec,r)</b></font>: function to offset only those points which are counter clockwise
+- <font size=3><b>offset_points_cw(sec,r) </b></font>: function to offset only those points which are clockwise
+- <font size=3><b>offset_points(sec,r) </b></font>: function to calculate offset of a list of 2d points. in defining sections, providing corner radius is a must
+- <font size=3><b>offset_seg_cw(sec,r) </b></font>: function offsets the segment only when the point is clockwise
+- <font size=3><b>offset_segv(sec,d) </b></font>: function makes the segments of the original section and offset each segment by a distance 'd'
+- <font size=3><b>offset(sec,r) </b></font>: calculates offset for a section 'sec' by amount 'r'
+- <font size=3><b>orthos_along_path(path,scale=1) </b></font>:
+- <font size=3><b>p_cir_t(p,cir) </b></font>: point to circle tangent line (point should be outside the circle)
+- <font size=3><b>pa2pb(path,zval) </b></font>: function to match the path to extrude points to the z-values of a solid to extrude along the path
+- <font size=3><b>path_extrude_closed(sec,path,twist=0) </b></font>: function to extrude a closed section to a closed path. closed path means the path provided has it's first and the last point same example a circle
+- <font size=3><b>path_extrude_open(sec,path,twist=0)</b></font>: function to extrude a closed section to an open path. twist can be set either to '0' or '1' depending on the shape produced
+- <font size=3><b>path_extrude(sec,path)</b></font>: function to extrude a section 'sec' along a open path 'path'
+- <font size=3><b>path_extrude2msec(sec_list,path) </b></font>: function to extrude multiple sections 'sec_list' along an open path 'path'. number of sections in the 'sec_list' >= len(path)
+- <font size=3><b>path_extrudec(sec,path) </b></font>: function to extrude a section 'sec' along a closed loop path 'path'
+- <font size=3><b>path_offset_n(sec,r) </b></font>: function to offset a 'path' by 'r' distance
+- <font size=3><b>path_offset(path,d) </b></font>: function to offset a 'path' by 'd' distance
+- <font size=3><b>path2path1(path1,path) </b></font> : function to match the points of path1 with path. i.e. path1 is independent variable and path is dependent variable
+- <font size=3><b>pies1(sec,pnts) </b></font>: function to find points 'pnts' which are inside an enclosed section 'sec'
+- <font size=3><b>plane(nv,radius) </b></font>: plane defined by normal 'nv' and 'radius'
+- <font size=3><b>pntsnfaces(bead2) </b></font>: function returns points and faces of a prism
+- <font size=3><b>ppesec(p0,sec)</b></font>: point's projection on an enclosed 3d section
+- <font size=3><b>ppplane(p0,v1,loc) </b></font>: function to find projected points of a given list of points 'p0' on a plane defined by normal'v1' and location 'loc'
+- <font size=3><b>prism(sec,path) </b></font>: function to make a prism with combination of 2d section and 2d path
+- <font size=3><b>prism1(sec,path,s=100,sp=0) </b></font>: produces a prism with each section divided in 's' number of points. sp: this gives a flexibility of defining the starting point of the section
+- <font size=3><b>prism2(sec,path,s=100,sp=0) </b></font>: similar to prism1 only order of offset is changed
+- <font size=3><b>pts(p) </b></font>: calculates the cumulative sum of 2d list of points 'p'
+- <font size=3><b>pts1(p)</b></font>: 'p' is a list of points. function calculates the cumulative sum of x,y values in the list while z value remains the same. this is mainly used in function cr(pl,s).
+- <font size=3><b>q_rot(s,pl) </b></font>: function to rotate a group of points "pl" around a series of axis with defined angles
+- <font size=3><b>q(vector=[1,0,0
+- <font size=3><b>r_sec(r1,r2,cp1,cp2) </b></font>: creates a rounded section around a line defined by points 'cp1' and 'cp2'. radius around 'cp1' is 'r1' and radius around 'cp2' is 'r2'
+- <font size=3><b>rm(theta) </b></font>: rotation matrix to rotate any line by an angle theta
+- <font size=3><b>rounded-star </b></font>:
+- <font size=3><b>rounding-various-rounded-cubes </b></font> :
+- <font size=3><b>rsz2d(sec,rsz) </b></font>: function to resize a 2d section to dimensions 'rsz'. resized section will be placed on bottom center of the original section
+- <font size=3><b>rsz2dc(sec,rsz) </b></font>: function to resize a 2d section to dimensions 'rsz'. resized section will be placed in center of the original section
+- <font size=3><b>rsz3d(prism,rsz) </b></font>: function to resize a 'prism' to dimensions 'rsz'. bottom left corner of both the prisms would be same
+- <font size=3><b>rsz3dc(prism,rsz) </b></font>: function to resize a 'prism' to dimensions 'rsz'. resized prism will be placed in the center of the original prism or center point of both the prisms will be same
+- <font size=3><b>s_int(s) </b></font>: calulates the self intersection points of a list of line segments 's'. it also picks the points in case the 2 lines are just connected at 1 point and are not crossing
+- <font size=3><b>s_int1(s)</b></font>: calcultes the self intersecting segments such that there is a complete intersection and not only end points touching
+- <font size=3><b>samsung-tab-s6-holder </b></font>:
+- <font size=3><b>scl2d_c(sec,sl) </b></font>: scale a 2d section such that the center of original and scaled section is same
+- <font size=3><b>scl2d(sec,sl)</b></font>: scale a 2d section to a scaling factor 'sl'
+- <font size=3><b>scl3d(p,s) </b></font>: scale any 3d prism to a scaling factor 's'
+- <font size=3><b>sec2vector(v1=[1,0,0
+- <font size=3><b>sl_int(sec,line) </b></font>: function to find intersection between an enclosed section in 3d space and a line
+- <font size=3><b>slice_sol(sol,n=10)</b></font>: function to slice a solid with 'n' intermediate steps
+- <font size=3><b>sol2vector(v1=[
+- <font size=3><b>sort_points(sec,list1) </b></font>: function picks the nearest point of a section from a reference section and matches the length of points for the 2 compared sections
+- <font size=3><b>sphere(r=0,cp=[0,0,0
+- <font size=3><b>sphere-through-parameteric-equation </b></font>:
+- <font size=3><b>sphere-with-pocket </b></font>:
+- <font size=3><b>spline_curve(p0,n=10,f=1) </b></font>: cubic spline curve based on the bezier considering 3 points. p0: control points. n: number of points between each 3 points. f: is a factor which an integer, lower values will make the spline sharp and higher values will be more curvy
+- <font size=3><b>squircle </b></font>:
+- <font size=3><b>sunflower </b></font>:
+- <font size=3><b>surf_base(surf,h=0) </b></font>: creates a solid from any surface, 'h' is the height of the base of the surface
+- <font size=3><b>surf_extrude(sec,path) </b></font>: extrudes an open section 'sec' to a 3d 'path' to create surface
+- <font size=3><b>surf_extrudef(surf,t=-.05) </b></font>: surface with a polyline 2d sketch and a 3d path. thickness of the surface can be set with parameter "t".  positive and negative value creates thickness towards +z and -z directions respectively
+- <font size=3><b>surf_offset(sec,d) </b></font>: function to offset the surface 'sec' by a distance 'd'
+- <font size=3><b>surface_for_fillet(sol1=[
+- <font size=3><b>surface_offset_sol(v,f2,t=-1) </b></font>: function to draw a solid by offsetting the surface. v and f2 are the vertices and faces of the surface and t is the thickness of the surface.'t' can be given any number - or +
+- <font size=3><b>swp_prism_h(prism_big,prism_small) </b></font>: creats a hollow prism with 2 similar prisms (1 big and 1 smaller)
+- <font size=3><b>t_cir_tarc(r1,r2,cp1,cp2,r,side=0,s=50) </b></font>: function draws a arc which is tangent to 2 circles defined by radiuses 'r1' and 'r2' and center points 'cp1' and 'cp2'. 's' is the number of segments of the tangent arc. 'r' is the radius of the tangent arc (it should be >= (r1+r2+center distance of 2 circles)/2). 'side' there are 2 sides of the circles where the arc could be created defined by '0' and '1'
+- <font size=3><b>tangents_along_path(path,scale=1) </b></font>:
+- <font size=3><b>tcct(r1,r2,cp1,cp2,cw=-1) </b></font>: two circle cross tangent
+- <font size=3><b>tctp(r1,r2,cp1,cp2) </b></font>: 2 circle tangent points (one side) r1 and r2 are the radius of 2 circles and cp1 and cp2 are the center points
+- <font size=3><b>tctpf(r1,r2,cp1,cp2) </b></font>: 2 circle tangent point full (both the sides)
+- <font size=3><b>torus-through-parameteric-equation </b></font>:
+- <font size=3><b>translate(p,sec) </b></font>: translates a prism or section by [x,y,z
+- <font size=3><b>v_sec_extrude(sec,path,o) </b></font>: extrude a section 'sec' through a path 'path' . section will vary from start to end such that at the end the section will be offset by 'o' distance
+- <font size=3><b>variation-in-path_extrude </b></font>:
+- <font size=3><b>vnf1(surf) </b></font>: function calculates vertices and faces for a given surface
+- <font size=3><b>vsp_extrude(sec,extrude_path, shape_path)</b></font>: function variable section and path extrude. sec: section to extrude. extrude_path: is the path on which the section needs to be extruded. shape_path: sculpting path. extrude path should always be a little longer than the sculpting shape
+- <font size=3><b>wavy-box </b></font>:
+- <font size=3><b>wrap_around </b></font>: complex function see the example to understand
+
+
+<!--EndFragment-->
+</body>
+
+</html>
