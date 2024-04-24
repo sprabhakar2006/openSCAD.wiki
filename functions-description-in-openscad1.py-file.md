@@ -1,7 +1,5 @@
 # Table of Contents (alphabetic ordered) refer file - "examples of various functions.ipynb"
-- [<font size=3><b>2W-wheel </b></font>: 2-wheeler wheel cmpletely designed in openscad](#2W-wheel)
 - [<font size=3><b>3d-knots </b></font>: various interesting 3d knots](#3d-knots)
-- [<font size=3><b>4W-wheel </b></font>: 4-wheeler wheel concept designed in openscad](#4W-wheel)
 - [<font size=3><b>align_sol_1(sol)</b></font>: same a align_sec_1 but for a solid with multiple slices](#align_sol_1)
 - [<font size=3><b>align_sol(sol,ang=10) </b></font>: same as align_sec but for solid with multiple slices](#align_sol)
 - [<font size=3><b>ang_2lineccw(p0,p1,p2) </b></font>: ccw angle of the line p0p2 from base line p0p1](#ang_2lineccw)
